@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Billy Kim | Research Notes</title>
-<meta name="description" content="Billy Kim's personal research notes on cryptography, AI, robotics, science, and technology.">
+<meta name="description" content="Billy Kim's personal research notes on cryptography, AI, robotics, science, technology, and long-term investing.">
 <meta name="author" content="Billy Kim">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://billykim-io.github.io/">
@@ -21,9 +21,9 @@
   --border: #252E48;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
   background: var(--bg);
@@ -72,6 +72,7 @@ h2 {
   color: var(--orange);
   font-size: 16px;
   font-weight: normal;
+  letter-spacing: 1px;
 }
 
 h3 {
@@ -84,21 +85,17 @@ section {
   padding: 25px 0;
 }
 
-.muted {
-  color: var(--muted);
-}
-
-.orange {
-  color: var(--orange);
-}
-
-.blue {
-  color: var(--blue);
-}
+.muted { color: var(--muted); }
+.orange { color: var(--orange); }
+.blue { color: var(--blue); }
 
 article {
-  padding: 12px 0;
+  padding: 18px 0;
   border-bottom: 1px solid var(--border);
+}
+
+article:last-child {
+  border-bottom: none;
 }
 
 .tag {
@@ -109,6 +106,22 @@ article {
   padding: 4px 10px;
   margin: 4px 2px;
   font-size: 12px;
+}
+
+.read-link {
+  display: inline-block;
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.read-link:hover {
+  background: var(--orange);
+  color: var(--bg);
+  text-decoration: none;
 }
 
 footer {
@@ -127,8 +140,15 @@ footer {
   50% { opacity: 0; }
 }
 
+@media (max-width: 600px) {
+  body { padding: 24px 18px; }
+  h1 { font-size: 36px; }
+  header { padding: 35px 0 25px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cursor { animation: none; }
+  html { scroll-behavior: auto; }
 }
 </style>
 </head>
@@ -138,7 +158,8 @@ footer {
 <nav>
 <a href="/">~/billykim</a>
 <a href="#about">About</a>
-<a href="#notes">Notes</a>
+<a href="#notes">Research Notes</a>
+<a href="#interests">Interests</a>
 <a href="https://github.com/billykim-io">GitHub</a>
 </nav>
 
@@ -223,46 +244,126 @@ Curiosity is my default state.
 
 <h2>02 / RESEARCH NOTES</h2>
 
+<p class="muted">
+A personal archive of questions, research,
+hypotheses, and independent thoughts.
+</p>
+
 <article>
-<h3>Prediction Is Not Control</h3>
+
+<small class="orange">2026.12.10 / NOTE 001</small>
+
+<h3>
+<a href="/posts/prediction-is-not-control/">
+Prediction Is Not Control
+</a>
+</h3>
+
 <p class="muted">
 JEPA / World Models / Physical Intelligence
 </p>
+
 <p>
-Exploring the distinction between predicting
-the physical world and acting within it.
+A world model tells you what should happen.
+A controller decides what to do when it doesn't.
 </p>
-<small class="orange">[ In progress ]</small>
+
+<a class="read-link"
+href="/posts/prediction-is-not-control/">
+Read article &rarr;
+</a>
+
 </article>
 
 <article>
-<h3>What Chopsticks Can Teach Us About Physical AI</h3>
+
+<small class="muted">NOTE 002</small>
+
+<h3>
+What Chopsticks Can Teach Us About Physical AI
+</h3>
+
 <p class="muted">
 Neuroscience / Motor Learning / Robotics
 </p>
+
 <p>
 Exploring what human dexterity and
 sensorimotor adaptation can teach us
 about machine intelligence.
 </p>
+
 <small class="orange">[ In progress ]</small>
+
 </article>
 
 <article>
-<h3>The Mathematics of Trust</h3>
+
+<small class="muted">NOTE 003</small>
+
+<h3>
+Intelligence Begins Where Vision Fails
+</h3>
+
+<p class="muted">
+Physical AI / Tactile Intelligence
+</p>
+
+<p>
+Exploring the limits of visual perception
+and the role of physical interaction
+in machine intelligence.
+</p>
+
+<small class="orange">[ In progress ]</small>
+
+</article>
+
+<article>
+
+<small class="muted">NOTE 004</small>
+
+<h3>
+The Mathematics of Trust
+</h3>
+
 <p class="muted">
 Cryptography / Information Theory
 </p>
+
 <p>
 Exploring the mathematical foundations
 of digital trust.
 </p>
+
 <small class="orange">[ In progress ]</small>
+
+</article>
+
+<article>
+
+<small class="muted">NOTE 005</small>
+
+<h3>
+Investing in Decades, Not Quarters
+</h3>
+
+<p class="muted">
+Technology / Long-term Investing
+</p>
+
+<p>
+Reflections on technological progress,
+compounding, and long-term thinking.
+</p>
+
+<small class="orange">[ In progress ]</small>
+
 </article>
 
 </section>
 
-<section>
+<section id="interests">
 
 <h2>03 / AREAS OF CURIOSITY</h2>
 
@@ -303,7 +404,7 @@ Interact Robotics
 
 <p>All views expressed here are personal.</p>
 
-<p>© 2026 Billy Kim</p>
+<p>&copy; 2026 Billy Kim</p>
 
 <p class="orange">
 Built with curiosity, not certainty.
