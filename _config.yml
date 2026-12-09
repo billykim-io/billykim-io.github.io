@@ -1,0 +1,7 @@
+title: Billy Kim | Research Notes
+author: Billy Kim
+description: Independent thoughts on science, technology, and intelligence.
+url: "https://billykim-io.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /posts/:title/
