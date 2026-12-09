@@ -4,7 +4,7 @@ layout: post
 title: "Prediction Is Not Control"
 author: Billy Kim
 date: 2026-12-10
-permalink: /posts/
+permalink: /posts/prediction-is-not-control/
 tags: [physical-ai, robotics, control, world-models, tactile]
 description: "A world model tells you what should happen. A controller decides what to do when it doesn't."
 ---
@@ -242,10 +242,13 @@ A simplified conceptual framework:
            v
     SENSORY FEEDBACK
            |
-           +----> STATE UPDATE
-                       |
-                       v
-                  NEXT ACTION
+           v
+      STATE UPDATE
+           |
+           v
+       NEXT ACTION
+           |
+           +--> Repeat
 ```
 
 The intelligence of the system should not be evaluated solely by the accuracy of its predictions.
@@ -310,7 +313,7 @@ Richer interaction with physical reality.
 
 ## About the Author
 
-Billy Kim is a co-founder of Interact Robotics.
+Billy Kim is a Korean entrepreneur educated in Japan and a co-founder of Interact Robotics.
 
 His interests include physical intelligence, robotics, cryptography, computer science, neuroscience, and emerging technologies.
 
