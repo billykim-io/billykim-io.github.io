@@ -3,255 +3,155 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Billy Kim | Research Notes</title>
-<meta name="description" content="Billy Kim's personal research notes on cryptography, AI, robotics, science, technology, and long-term investing.">
-<meta name="author" content="Billy Kim">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://billykim-io.github.io/">
-
-<style>
-:root {
-  color-scheme: dark;
-  --bg: #0B0E18;
-  --blue: #668CFF;
-  --orange: #FF8738;
-  --text: #DCE2F0;
-  --muted: #929DB5;
-  --border: #252E48;
-}
-
-* { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: monospace;
-  max-width: 820px;
-  margin: auto;
-  padding: 32px 24px;
-  line-height: 1.8;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  font-size: 13px;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 20px;
-}
-
-a {
-  color: var(--blue);
-  text-decoration: none;
-}
-
-a:hover {
-  color: var(--orange);
-  text-decoration: underline;
-}
-
-nav a:first-child {
-  color: var(--orange);
-}
-
-header {
-  padding: 55px 0 35px;
-}
-
-h1 {
-  color: #F0F6FC;
-  font-size: 42px;
-  margin: 10px 0;
-}
-
-h2 {
-  color: var(--orange);
-  font-size: 16px;
-  font-weight: normal;
-  letter-spacing: 1px;
-}
-
-h3 {
-  color: var(--blue);
-  font-size: 18px;
-}
-
-section {
-  border-top: 1px solid var(--border);
-  padding: 25px 0;
-}
-
-.muted { color: var(--muted); }
-.orange { color: var(--orange); }
-.blue { color: var(--blue); }
-
-article {
-  padding: 18px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-article:last-child {
-  border-bottom: none;
-}
-
-.tag {
-  display: inline-block;
-  color: var(--blue);
-  border: 1px solid #354B85;
-  border-radius: 4px;
-  padding: 4px 10px;
-  margin: 4px 2px;
-  font-size: 12px;
-}
-
-.read-link {
-  display: inline-block;
-  color: var(--orange);
-  border: 1px solid var(--orange);
-  border-radius: 4px;
-  padding: 6px 12px;
-  margin-top: 8px;
-  font-size: 13px;
-}
-
-.read-link:hover {
-  background: var(--orange);
-  color: var(--bg);
-  text-decoration: none;
-}
-
-footer {
-  border-top: 1px solid var(--border);
-  padding: 25px 0;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.cursor {
-  color: var(--orange);
-  animation: blink 1.2s infinite;
-}
-
-@keyframes blink {
-  50% { opacity: 0; }
-}
-
-@media (max-width: 600px) {
-  body { padding: 24px 18px; }
-  h1 { font-size: 36px; }
-  header { padding: 35px 0 25px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cursor { animation: none; }
-  html { scroll-behavior: auto; }
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billy Kim</title>
+<meta name="description" content="Curious about the mathematics of trust and the physics of intelligence.">
+<link rel="stylesheet" href="/assets/research.css">
 </head>
 
 <body>
 
+<div class="masthead">
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+
+<circle cx="100" cy="100" r="97" fill="#282a29" stroke="#777b72"/>
+
+<g fill="none" stroke="#d5cdb6" stroke-width="1.6" stroke-linejoin="round">
+
+<circle cx="100" cy="42" r="7"/>
+<circle cx="100" cy="42" r="3"/>
+
+<path d="M94 48 L43 132 A80 80 0 0 0 157 132 L106 48"/>
+
+<path d="M43 132 A80 80 0 0 0 157 132 L149 123 A68 68 0 0 1 51 123 Z"/>
+
+<path d="M96 50 L60 125 M104 50 L140 125"/>
+
+<path d="M100 49 L100 150 L106 150 L106 49"/>
+
+<path d="M76 84 H124 M65 105 Q100 121 135 105"/>
+
+<rect x="109" y="66" width="43" height="8"/>
+<rect x="150" y="63" width="7" height="14"/>
+<rect x="107" y="63" width="6" height="14"/>
+
+<circle cx="103" cy="146" r="8" fill="#282a29"/>
+<circle cx="103" cy="146" r="3"/>
+
+<path d="M96 154 V166 H110 V154 M91 166 H115"/>
+
+<path d="M49 132 L54 127
+M57 139 L61 133
+M66 145 L69 139
+M76 150 L78 143
+M87 153 L88 146
+M99 155 V148
+M111 153 L110 146
+M123 150 L121 143
+M134 145 L131 139
+M143 139 L139 133
+M151 132 L146 127"/>
+
+</g>
+</svg>
+</div>
+
+<div class="paper">
+
 <nav>
-<a href="/">~/billykim</a>
+<a href="/">Billy Kim</a>
 <a href="#about">About</a>
-<a href="#notes">Research Notes</a>
+<a href="#research">Research Notes</a>
 <a href="#interests">Interests</a>
 <a href="https://github.com/billykim-io">GitHub</a>
 </nav>
 
 <header>
 
-<p class="orange">$ whoami</p>
+<h1>Billy Kim</h1>
 
-<h1>Billy Kim<span class="cursor">_</span></h1>
-
-<p class="blue">
-Cryptography / AI / Robotics
+<p style="color:#777873;letter-spacing:1px;">
+Cryptography · AI · Robotics
 </p>
 
-<p>
-Curious about the mathematics of trust
-and the physics of intelligence.
+<p style="font-size:21px;">
+Curious about the mathematics of trust and the physics of intelligence.
 </p>
 
-<p class="muted">
-Independent thoughts. First principles.
-Continuous learning.
+<p style="color:#888;">
+Independent thoughts. First principles. Continuous learning.
 </p>
 
 </header>
 
-<main>
-
 <section id="about">
 
-<h2>01 / ABOUT ME</h2>
+<h2>About Me</h2>
 
-<p class="orange">
-Korean. Educated in Japan.<br>
-ADHD brain. Concerta-powered.<br>
-Nine vitamin C tablets a day.
+<p>
+Korean. Educated in Japan. ADHD brain. Concerta-powered. Nine vitamin C tablets a day.
 </p>
 
 <p>
-I enjoy going down rabbit holes,
-learning deeply across disciplines,
-and connecting seemingly unrelated ideas.
+I enjoy going down rabbit holes, learning deeply across disciplines, and connecting seemingly unrelated ideas.
 </p>
 
 <p>
-Fascinated by the universe, computer science,
-cryptography, artificial intelligence,
-robotics, and emerging technologies.
+Fascinated by the universe, computer science, cryptography, artificial intelligence, robotics, and emerging technologies.
 </p>
 
 <p>
-Deeply interested in research,
-first-principles thinking, human health,
-nutrition, neuroscience, and longevity.
+Deeply interested in research, first-principles thinking, human health, nutrition, neuroscience, and longevity.
 </p>
 
 <p>
-Connecting people, ideas, technology,
-and opportunities across Asia.
+Connecting people, ideas, technology, and opportunities across Asia.
 </p>
 
-<p class="blue">
-Long-term investor.<br>
-Independent thinker.<br>
-Cross-disciplinary learner.<br>
-Asia connector.
+<p>
+Long-term investor. Independent thinker. Cross-disciplinary learner. Asia connector.
 </p>
 
 <p>
 Co-founder of
-<a href="https://interact-robotics.com/">
-Interact Robotics
-</a>.
+<a href="https://interactrobotics.ai">Interact Robotics</a>.
 </p>
 
-<p class="orange">
-Curiosity is my default state.
-</p>
+<p><em>Curiosity is my default state.</em></p>
 
 </section>
 
-<section id="notes">
+<section id="research">
 
-<h2>02 / RESEARCH NOTES</h2>
+<h2>Research Notes</h2>
 
-<p class="muted">
-A personal archive of questions, research,
-hypotheses, and independent thoughts.
+<p>
+A personal archive of ideas, research, and questions about intelligence, computation, and the physical world.
 </p>
 
 <article>
 
-<small class="orange">2026.12.10 / NOTE 001</small>
+<small>11 December 2026</small>
+
+<h3>
+<a href="/posts/the-bottleneck-of-physical-intelligence/">
+The Bottleneck of Physical Intelligence
+</a>
+</h3>
+
+<p>
+Laws live in text. Parameters live in contact.
+</p>
+
+<a href="/posts/the-bottleneck-of-physical-intelligence/">
+Read article →
+</a>
+
+</article>
+
+<article>
+
+<small>10 December 2026</small>
 
 <h3>
 <a href="/posts/prediction-is-not-control/">
@@ -259,105 +159,45 @@ Prediction Is Not Control
 </a>
 </h3>
 
-<p class="muted">
-JEPA / World Models / Physical Intelligence
-</p>
-
 <p>
-A world model tells you what should happen.
-A controller decides what to do when it doesn't.
+On world models, prediction, and the fundamental challenges of physical intelligence.
 </p>
 
-<a class="read-link"
-href="/posts/prediction-is-not-control/">
-Read article &rarr;
+<a href="/posts/prediction-is-not-control/">
+Read article →
 </a>
 
 </article>
 
 <article>
 
-<small class="muted">NOTE 002</small>
+<small>Upcoming</small>
 
-<h3>
-What Chopsticks Can Teach Us About Physical AI
-</h3>
-
-<p class="muted">
-Neuroscience / Motor Learning / Robotics
-</p>
-
-<p>
-Exploring what human dexterity and
-sensorimotor adaptation can teach us
-about machine intelligence.
-</p>
-
-<small class="orange">[ In progress ]</small>
+<h3>Chopsticks and Physical Intelligence</h3>
 
 </article>
 
 <article>
 
-<small class="muted">NOTE 003</small>
+<small>Upcoming</small>
 
-<h3>
-Intelligence Begins Where Vision Fails
-</h3>
-
-<p class="muted">
-Physical AI / Tactile Intelligence
-</p>
-
-<p>
-Exploring the limits of visual perception
-and the role of physical interaction
-in machine intelligence.
-</p>
-
-<small class="orange">[ In progress ]</small>
+<h3>Intelligence Begins Where Vision Fails</h3>
 
 </article>
 
 <article>
 
-<small class="muted">NOTE 004</small>
+<small>Upcoming</small>
 
-<h3>
-The Mathematics of Trust
-</h3>
-
-<p class="muted">
-Cryptography / Information Theory
-</p>
-
-<p>
-Exploring the mathematical foundations
-of digital trust.
-</p>
-
-<small class="orange">[ In progress ]</small>
+<h3>The Mathematics of Trust</h3>
 
 </article>
 
 <article>
 
-<small class="muted">NOTE 005</small>
+<small>Upcoming</small>
 
-<h3>
-Investing in Decades, Not Quarters
-</h3>
-
-<p class="muted">
-Technology / Long-term Investing
-</p>
-
-<p>
-Reflections on technological progress,
-compounding, and long-term thinking.
-</p>
-
-<small class="orange">[ In progress ]</small>
+<h3>Investing in Decades, Not Quarters</h3>
 
 </article>
 
@@ -365,7 +205,7 @@ compounding, and long-term thinking.
 
 <section id="interests">
 
-<h2>03 / AREAS OF CURIOSITY</h2>
+<h2>Interests</h2>
 
 <span class="tag">Cryptography</span>
 <span class="tag">Computer Science</span>
@@ -388,29 +228,27 @@ compounding, and long-term thinking.
 
 </section>
 
-</main>
-
 <footer>
 
 <p>
-<a href="https://github.com/billykim-io">
-GitHub
-</a>
-/
-<a href="https://interact-robotics.com/">
-Interact Robotics
-</a>
+<a href="https://github.com/billykim-io">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://interactrobotics.ai">Interact Robotics</a>
 </p>
 
-<p>All views expressed here are personal.</p>
+<p>
+All views expressed here are personal.
+</p>
 
-<p>&copy; 2026 Billy Kim</p>
-
-<p class="orange">
+<p>
+© 2026 Billy Kim.
+<br>
 Built with curiosity, not certainty.
 </p>
 
 </footer>
+
+</div>
 
 </body>
 </html>
