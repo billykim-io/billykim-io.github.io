@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "Prediction Is Not Control"
@@ -8,8 +7,6 @@ permalink: /posts/prediction-is-not-control/
 tags: [physical-ai, robotics, control, world-models, tactile]
 description: "A world model tells you what should happen. A controller decides what to do when it doesn't."
 ---
-
-# Prediction Is Not Control
 
 *By Billy Kim · December 2026 · Personal Research Notes*
 
