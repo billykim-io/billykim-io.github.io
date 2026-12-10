@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "The Bottleneck of Physical Intelligence"
@@ -8,8 +7,6 @@ permalink: /posts/the-bottleneck-of-physical-intelligence/
 tags: [physical-ai, robotics, world-models, scaling, tactile, control]
 description: "Laws live in text. Parameters live in contact. Profile the bottleneck before you scale."
 ---
-
-# The Bottleneck of Physical Intelligence
 
 *By Billy Kim · December 2026 · Personal Research Notes*
 
