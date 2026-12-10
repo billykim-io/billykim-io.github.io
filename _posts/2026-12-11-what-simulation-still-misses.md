@@ -1,6 +1,6 @@
 ---
 title: "What Simulation Still Misses in Physical AI"
-date: 2026-12-11 09:00:00 +0900
+date: 2026-12-11 00:00:00 +0900
 categories: [Research, Physical AI]
 tags: [robotics, real2sim2real, contact-intelligence, haptics, robot-learning]
 description: "Notes on Real2Sim2Real, human manipulation skills, and learning transferable representations of physical contact."
